@@ -1,0 +1,1059 @@
+{
+  "players": [
+    {
+      "id": 1,
+      "name": "Naresh",
+      "team": "NRV LEGENDS",
+      "role": "All Rounder",
+      "born": "12 May 1998",
+      "birthPlace": "Hyderabad",
+      "batting": "Right Hand Bat",
+      "bowling": "Right Arm Medium",
+      "matches": 120,
+      "runs": 2850,
+      "wickets": 98,
+      "strikeRate": 142.35,
+      "economy": 6.8,
+      "highest": "118*",
+      "average": 37.8,
+      "image": "images/Naresh.jpeg",
+
+      "battingForm": [
+        { "score": "78(52)", "opp": "Titans", "format": "T20", "date": "20 Jul 26" },
+        { "score": "65(40)", "opp": "Warriors", "format": "T20", "date": "16 Jul 26" },
+        { "score": "102(74)", "opp": "Kings", "format": "ODI", "date": "10 Jul 26" }
+      ],
+
+      "bowlingForm": [
+        { "figures": "3/24", "opp": "Titans", "format": "T20", "date": "20 Jul 26" },
+        { "figures": "2/38", "opp": "Warriors", "format": "ODI", "date": "16 Jul 26" }
+      ],
+
+      "ranking": [
+        { "format": "T20", "current": 5, "best": 2 },
+        { "format": "ODI", "current": 12, "best": 8 },
+        { "format": "Test", "current": 20, "best": 15 }
+      ],
+
+      "battingSummary": {
+        "matches": 120,
+        "innings": 115,
+        "runs": 2850,
+        "balls": 2015,
+        "highest": "118*",
+        "average": 37.8,
+        "strikeRate": 142.35
+      },
+
+      "bowlingSummary": {
+        "matches": 120,
+        "innings": 88,
+        "balls": 1968,
+        "runs": 2230,
+        "maidens": 6,
+        "wickets": 98,
+        "average": 22.75,
+        "economy": 6.8
+      }
+    },
+
+    {
+      "id": 2,
+      "name": "Kiran",
+      "team": "NRV LEGENDS",
+      "role": "Batsman",
+      "born": "18 Aug 1999",
+      "birthPlace": "Kadapa",
+      "batting": "Right Hand Bat",
+      "bowling": "Right Arm Medium",
+      "matches": 98,
+      "runs": 2410,
+      "wickets": 0,
+      "strikeRate": 136.80,
+      "economy": "-",
+      "highest": "102",
+      "average": 42.3,
+      "image": "images/kiran.jpeg",
+
+      "battingForm": [
+        { "score": "45(30)", "opp": "Lions", "format": "T20", "date": "19 Jul 26" },
+        { "score": "102(71)", "opp": "Kings", "format": "ODI", "date": "15 Jul 26" },
+        { "score": "67(49)", "opp": "Titans", "format": "T20", "date": "09 Jul 26" }
+      ],
+
+      "bowlingForm": [
+        { "figures": "3/24", "opp": "Titans", "format": "T20", "date": "20 Jul 26" },
+        { "figures": "2/38", "opp": "Warriors", "format": "ODI", "date": "16 Jul 26" }
+      ],
+
+      "ranking": [
+        { "format": "T20", "current": 8, "best": 5 },
+        { "format": "ODI", "current": 15, "best": 10 },
+        { "format": "Test", "current": 40, "best": 31 }
+      ],
+
+      "battingSummary": {
+        "matches": 98,
+        "innings": 96,
+        "runs": 2410,
+        "balls": 1762,
+        "highest": "102",
+        "average": 42.3,
+        "strikeRate": 136.8
+      },
+
+      "bowlingSummary": {
+        "matches": 98,
+        "innings": 0,
+        "balls": 0,
+        "runs": 0,
+        "maidens": 0,
+        "wickets": 0,
+        "average": 0,
+        "economy": 0
+      }
+    },
+    {
+      "id": 3,
+      "name": "Vinod",
+      "team": "NRV LEGENDS",
+      "role": "Batsman",
+      "born": "18 Aug 1999",
+      "birthPlace": "Kadapa",
+      "batting": "Right Hand Bat",
+      "bowling": "Right Arm Medium",
+      "matches": 98,
+      "runs": 2410,
+      "wickets": 0,
+      "strikeRate": 136.80,
+      "economy": "-",
+      "highest": "102",
+      "average": 42.3,
+      "image": "images/Vinod.jpeg",
+
+      "battingForm": [
+        { "score": "45(30)", "opp": "Lions", "format": "T20", "date": "19 Jul 26" },
+        { "score": "102(71)", "opp": "Kings", "format": "ODI", "date": "15 Jul 26" },
+        { "score": "67(49)", "opp": "Titans", "format": "T20", "date": "09 Jul 26" }
+      ],
+
+     "bowlingForm": [
+        { "figures": "3/24", "opp": "Titans", "format": "T20", "date": "20 Jul 26" },
+        { "figures": "2/38", "opp": "Warriors", "format": "ODI", "date": "16 Jul 26" }
+      ],
+
+      "ranking": [
+        { "format": "T20", "current": 8, "best": 5 },
+        { "format": "ODI", "current": 15, "best": 10 },
+        { "format": "Test", "current": 40, "best": 31 }
+      ],
+
+      "battingSummary": {
+        "matches": 98,
+        "innings": 96,
+        "runs": 2410,
+        "balls": 1762,
+        "highest": "102",
+        "average": 42.3,
+        "strikeRate": 136.8
+      },
+
+      "bowlingSummary": {
+        "matches": 98,
+        "innings": 0,
+        "balls": 0,
+        "runs": 0,
+        "maidens": 0,
+        "wickets": 0,
+        "average": 0,
+        "economy": 0
+      }
+    },
+    {
+      "id": 4,
+      "name": "Lava",
+      "team": "NRV LEGENDS",
+      "role": "Batsman",
+      "born": "18 Aug 1999",
+      "birthPlace": "Kadapa",
+      "batting": "Right Hand Bat",
+      "bowling": "Right Arm Medium",
+      "matches": 98,
+      "runs": 2410,
+      "wickets": 0,
+      "strikeRate": 136.80,
+      "economy": "-",
+      "highest": "102",
+      "average": 42.3,
+      "image": "images/Lava.jpeg",
+
+      "battingForm": [
+        { "score": "45(30)", "opp": "Lions", "format": "T20", "date": "19 Jul 26" },
+        { "score": "102(71)", "opp": "Kings", "format": "ODI", "date": "15 Jul 26" },
+        { "score": "67(49)", "opp": "Titans", "format": "T20", "date": "09 Jul 26" }
+      ],
+
+      "bowlingForm": [
+        { "figures": "3/24", "opp": "Titans", "format": "T20", "date": "20 Jul 26" },
+        { "figures": "2/38", "opp": "Warriors", "format": "ODI", "date": "16 Jul 26" }
+      ],
+
+      "ranking": [
+        { "format": "T20", "current": 8, "best": 5 },
+        { "format": "ODI", "current": 15, "best": 10 },
+        { "format": "Test", "current": 40, "best": 31 }
+      ],
+
+      "battingSummary": {
+        "matches": 98,
+        "innings": 96,
+        "runs": 2410,
+        "balls": 1762,
+        "highest": "102",
+        "average": 42.3,
+        "strikeRate": 136.8
+      },
+
+      "bowlingSummary": {
+        "matches": 98,
+        "innings": 0,
+        "balls": 0,
+        "runs": 0,
+        "maidens": 0,
+        "wickets": 0,
+        "average": 0,
+        "economy": 0
+      }
+    },
+    {
+      "id": 5,
+      "name": "Manoj",
+      "team": "NRV LEGENDS",
+      "role": "Batsman",
+      "born": "18 Aug 1999",
+      "birthPlace": "Kadapa",
+      "batting": "Right Hand Bat",
+      "bowling": "Right Arm Medium",
+      "matches": 98,
+      "runs": 2410,
+      "wickets": 0,
+      "strikeRate": 136.80,
+      "economy": "-",
+      "highest": "102",
+      "average": 42.3,
+      "image": "images/manoj.jpeg",
+
+      "battingForm": [
+        { "score": "45(30)", "opp": "Lions", "format": "T20", "date": "19 Jul 26" },
+        { "score": "102(71)", "opp": "Kings", "format": "ODI", "date": "15 Jul 26" },
+        { "score": "67(49)", "opp": "Titans", "format": "T20", "date": "09 Jul 26" }
+      ],
+
+     "bowlingForm": [
+        { "figures": "3/24", "opp": "Titans", "format": "T20", "date": "20 Jul 26" },
+        { "figures": "2/38", "opp": "Warriors", "format": "ODI", "date": "16 Jul 26" }
+      ],
+
+      "ranking": [
+        { "format": "T20", "current": 8, "best": 5 },
+        { "format": "ODI", "current": 15, "best": 10 },
+        { "format": "Test", "current": 40, "best": 31 }
+      ],
+
+      "battingSummary": {
+        "matches": 98,
+        "innings": 96,
+        "runs": 2410,
+        "balls": 1762,
+        "highest": "102",
+        "average": 42.3,
+        "strikeRate": 136.8
+      },
+
+      "bowlingSummary": {
+        "matches": 98,
+        "innings": 0,
+        "balls": 0,
+        "runs": 0,
+        "maidens": 0,
+        "wickets": 0,
+        "average": 0,
+        "economy": 0
+      }
+    },
+    {
+      "id": 6,
+      "name": "Chandu",
+      "team": "NRV LEGENDS",
+      "role": "Batsman",
+      "born": "18 Aug 1999",
+      "birthPlace": "Kadapa",
+      "batting": "Right Hand Bat",
+      "bowling": "Left Arm Medium",
+      "matches": 98,
+      "runs": 2410,
+      "wickets": 0,
+      "strikeRate": 136.80,
+      "economy": "-",
+      "highest": "102",
+      "average": 42.3,
+      "image": "images/Chandu.jpeg",
+
+      "battingForm": [
+        { "score": "45(30)", "opp": "Lions", "format": "T20", "date": "19 Jul 26" },
+        { "score": "102(71)", "opp": "Kings", "format": "ODI", "date": "15 Jul 26" },
+        { "score": "67(49)", "opp": "Titans", "format": "T20", "date": "09 Jul 26" }
+      ],
+
+      "bowlingForm": [
+        { "figures": "3/24", "opp": "Titans", "format": "T20", "date": "20 Jul 26" },
+        { "figures": "2/38", "opp": "Warriors", "format": "ODI", "date": "16 Jul 26" }
+      ],
+
+      "ranking": [
+        { "format": "T20", "current": 8, "best": 5 },
+        { "format": "ODI", "current": 15, "best": 10 },
+        { "format": "Test", "current": 40, "best": 31 }
+      ],
+
+      "battingSummary": {
+        "matches": 98,
+        "innings": 96,
+        "runs": 2410,
+        "balls": 1762,
+        "highest": "102",
+        "average": 42.3,
+        "strikeRate": 136.8
+      },
+
+      "bowlingSummary": {
+        "matches": 98,
+        "innings": 0,
+        "balls": 0,
+        "runs": 0,
+        "maidens": 0,
+        "wickets": 0,
+        "average": 0,
+        "economy": 0
+      }
+    },
+    {
+      "id": 7,
+      "name": "Saran",
+      "team": "NRV LEGENDS",
+      "role": "Batsman",
+      "born": "18 Aug 1999",
+      "birthPlace": "Kadapa",
+      "batting": "Right Hand Bat",
+      "bowling": "Right Arm Fast",
+      "matches": 98,
+      "runs": 2410,
+      "wickets": 0,
+      "strikeRate": 136.80,
+      "economy": "-",
+      "highest": "102",
+      "average": 42.3,
+      "image": "images/Saran (2).jpeg",
+
+      "battingForm": [
+        { "score": "45(30)", "opp": "Lions", "format": "T20", "date": "19 Jul 26" },
+        { "score": "102(71)", "opp": "Kings", "format": "ODI", "date": "15 Jul 26" },
+        { "score": "67(49)", "opp": "Titans", "format": "T20", "date": "09 Jul 26" }
+      ],
+
+      "bowlingForm": [
+        { "figures": "3/24", "opp": "Titans", "format": "T20", "date": "20 Jul 26" },
+        { "figures": "2/38", "opp": "Warriors", "format": "ODI", "date": "16 Jul 26" }
+      ],
+
+      "ranking": [
+        { "format": "T20", "current": 8, "best": 5 },
+        { "format": "ODI", "current": 15, "best": 10 },
+        { "format": "Test", "current": 40, "best": 31 }
+      ],
+
+      "battingSummary": {
+        "matches": 98,
+        "innings": 96,
+        "runs": 2410,
+        "balls": 1762,
+        "highest": "102",
+        "average": 42.3,
+        "strikeRate": 136.8
+      },
+
+      "bowlingSummary": {
+        "matches": 98,
+        "innings": 0,
+        "balls": 0,
+        "runs": 0,
+        "maidens": 0,
+        "wickets": 0,
+        "average": 0,
+        "economy": 0
+      }
+    },
+    {
+      "id": 8,
+      "name": "Bhupathi",
+      "team": "NRV LEGENDS",
+      "role": "Batsman",
+      "born": "18 Aug 1999",
+      "birthPlace": "Kadapa",
+      "batting": "Rigth Hand Bat",
+      "bowling": "Right Arm Medium",
+      "matches": 98,
+      "runs": 2410,
+      "wickets": 0,
+      "strikeRate": 136.80,
+      "economy": "-",
+      "highest": "102",
+      "average": 42.3,
+      "image": "images/bhipathi.jpeg",
+
+      "battingForm": [
+        { "score": "45(30)", "opp": "Lions", "format": "T20", "date": "19 Jul 26" },
+        { "score": "102(71)", "opp": "Kings", "format": "ODI", "date": "15 Jul 26" },
+        { "score": "67(49)", "opp": "Titans", "format": "T20", "date": "09 Jul 26" }
+      ],
+
+     "bowlingForm": [
+        { "figures": "3/24", "opp": "Titans", "format": "T20", "date": "20 Jul 26" },
+        { "figures": "2/38", "opp": "Warriors", "format": "ODI", "date": "16 Jul 26" }
+      ],
+
+      "ranking": [
+        { "format": "T20", "current": 8, "best": 5 },
+        { "format": "ODI", "current": 15, "best": 10 },
+        { "format": "Test", "current": 40, "best": 31 }
+      ],
+
+      "battingSummary": {
+        "matches": 98,
+        "innings": 96,
+        "runs": 2410,
+        "balls": 1762,
+        "highest": "102",
+        "average": 42.3,
+        "strikeRate": 136.8
+      },
+
+      "bowlingSummary": {
+        "matches": 98,
+        "innings": 0,
+        "balls": 0,
+        "runs": 0,
+        "maidens": 0,
+        "wickets": 0,
+        "average": 0,
+        "economy": 0
+      }
+    },
+    {
+      "id": 9,
+      "name": "Hasan",
+      "team": "NRV LEGENDS",
+      "role": "Batsman",
+      "born": "18 Aug 1999",
+      "birthPlace": "Kadapa",
+      "batting": "Right Hand Bat",
+      "bowling": "Right Arm Medium",
+      "matches": 98,
+      "runs": 2410,
+      "wickets": 0,
+      "strikeRate": 136.80,
+      "economy": "-",
+      "highest": "102",
+      "average": 42.3,
+      "image": "images/IMG-20230101-WA0030.jpg",
+
+      "battingForm": [
+        { "score": "45(30)", "opp": "Lions", "format": "T20", "date": "19 Jul 26" },
+        { "score": "102(71)", "opp": "Kings", "format": "ODI", "date": "15 Jul 26" },
+        { "score": "67(49)", "opp": "Titans", "format": "T20", "date": "09 Jul 26" }
+      ],
+
+      "bowlingForm": [
+        { "figures": "3/24", "opp": "Titans", "format": "T20", "date": "20 Jul 26" },
+        { "figures": "2/38", "opp": "Warriors", "format": "ODI", "date": "16 Jul 26" }
+      ],
+
+      "ranking": [
+        { "format": "T20", "current": 8, "best": 5 },
+        { "format": "ODI", "current": 15, "best": 10 },
+        { "format": "Test", "current": 40, "best": 31 }
+      ],
+
+      "battingSummary": {
+        "matches": 98,
+        "innings": 96,
+        "runs": 2410,
+        "balls": 1762,
+        "highest": "102",
+        "average": 42.3,
+        "strikeRate": 136.8
+      },
+
+      "bowlingSummary": {
+        "matches": 98,
+        "innings": 0,
+        "balls": 0,
+        "runs": 0,
+        "maidens": 0,
+        "wickets": 0,
+        "average": 0,
+        "economy": 0
+      }
+    },
+    {
+      "id": 10,
+      "name": "Venu",
+      "team": "NRV LEGENDS",
+      "role": "Bowler",
+      "born": "18 Aug 1999",
+      "birthPlace": "Kadapa",
+      "batting": "Right Hand Bat",
+      "bowling": "Right Arm Medium",
+      "matches": 98,
+      "runs": 2410,
+      "wickets": 0,
+      "strikeRate": 136.80,
+      "economy": "-",
+      "highest": "102",
+      "average": 42.3,
+      "image": "images/Venu.jpeg",
+
+      "battingForm": [
+        { "score": "45(30)", "opp": "Lions", "format": "T20", "date": "19 Jul 26" },
+        { "score": "102(71)", "opp": "Kings", "format": "ODI", "date": "15 Jul 26" },
+        { "score": "67(49)", "opp": "Titans", "format": "T20", "date": "09 Jul 26" }
+      ],
+
+     "bowlingForm": [
+        { "figures": "3/24", "opp": "Titans", "format": "T20", "date": "20 Jul 26" },
+        { "figures": "2/38", "opp": "Warriors", "format": "ODI", "date": "16 Jul 26" }
+      ],
+
+      "ranking": [
+        { "format": "T20", "current": 8, "best": 5 },
+        { "format": "ODI", "current": 15, "best": 10 },
+        { "format": "Test", "current": 40, "best": 31 }
+      ],
+
+      "battingSummary": {
+        "matches": 98,
+        "innings": 96,
+        "runs": 2410,
+        "balls": 1762,
+        "highest": "102",
+        "average": 42.3,
+        "strikeRate": 136.8
+      },
+
+      "bowlingSummary": {
+        "matches": 98,
+        "innings": 0,
+        "balls": 0,
+        "runs": 0,
+        "maidens": 0,
+        "wickets": 0,
+        "average": 0,
+        "economy": 0
+      }
+    },
+    {
+      "id": 11,
+      "name": "Hema J",
+      "team": "NRV LEGENDS",
+      "role": "Bowler",
+      "born": "18 Aug 1999",
+      "birthPlace": "Kadapa",
+      "batting": "Rigth Hand Bat",
+      "bowling": "Right Arm Medium",
+      "matches": 98,
+      "runs": 2410,
+      "wickets": 0,
+      "strikeRate": 136.80,
+      "economy": "-",
+      "highest": "102",
+      "average": 42.3,
+      "image": "images/Hema J.jpeg",
+
+      "battingForm": [
+        { "score": "45(30)", "opp": "Lions", "format": "T20", "date": "19 Jul 26" },
+        { "score": "102(71)", "opp": "Kings", "format": "ODI", "date": "15 Jul 26" },
+        { "score": "67(49)", "opp": "Titans", "format": "T20", "date": "09 Jul 26" }
+      ],
+
+      "bowlingForm": [
+        { "figures": "3/24", "opp": "Titans", "format": "T20", "date": "20 Jul 26" },
+        { "figures": "2/38", "opp": "Warriors", "format": "ODI", "date": "16 Jul 26" }
+      ],
+
+      "ranking": [
+        { "format": "T20", "current": 8, "best": 5 },
+        { "format": "ODI", "current": 15, "best": 10 },
+        { "format": "Test", "current": 40, "best": 31 }
+      ],
+
+      "battingSummary": {
+        "matches": 98,
+        "innings": 96,
+        "runs": 2410,
+        "balls": 1762,
+        "highest": "102",
+        "average": 42.3,
+        "strikeRate": 136.8
+      },
+
+      "bowlingSummary": {
+        "matches": 98,
+        "innings": 0,
+        "balls": 0,
+        "runs": 0,
+        "maidens": 0,
+        "wickets": 0,
+        "average": 0,
+        "economy": 0
+      }
+    },
+    {
+      "id": 12,
+      "name": "Dillep",
+      "team": "NRV LEGENDS",
+      "role": "Bowler",
+      "born": "18 Aug 1999",
+      "birthPlace": "Kadapa",
+      "batting": "Left Hand Bat",
+      "bowling": "Left Arm Medium",
+      "matches": 98,
+      "runs": 2410,
+      "wickets": 0,
+      "strikeRate": 136.80,
+      "economy": "-",
+      "highest": "102",
+      "average": 42.3,
+      "image": "images/Dileep.jpeg",
+
+      "battingForm": [
+        { "score": "45(30)", "opp": "Lions", "format": "T20", "date": "19 Jul 26" },
+        { "score": "102(71)", "opp": "Kings", "format": "ODI", "date": "15 Jul 26" },
+        { "score": "67(49)", "opp": "Titans", "format": "T20", "date": "09 Jul 26" }
+      ],
+
+      "bowlingForm": [],
+
+      "ranking": [
+        { "format": "T20", "current": 8, "best": 5 },
+        { "format": "ODI", "current": 15, "best": 10 },
+        { "format": "Test", "current": 40, "best": 31 }
+      ],
+
+      "battingSummary": {
+        "matches": 98,
+        "innings": 96,
+        "runs": 2410,
+        "balls": 1762,
+        "highest": "102",
+        "average": 42.3,
+        "strikeRate": 136.8
+      },
+
+      "bowlingSummary": {
+        "matches": 98,
+        "innings": 0,
+        "balls": 0,
+        "runs": 0,
+        "maidens": 0,
+        "wickets": 0,
+        "average": 0,
+        "economy": 0
+      }
+    },
+    {
+      "id": 13,
+      "name": "Hemanth",
+      "team": "NRV LEGENDS",
+      "role": "Bowler",
+      "born": "18 Aug 1999",
+      "birthPlace": "Kadapa",
+      "batting": "Right Hand Bat",
+      "bowling": "Right Arm Fast",
+      "matches": 98,
+      "runs": 2410,
+      "wickets": 0,
+      "strikeRate": 136.80,
+      "economy": "-",
+      "highest": "102",
+      "average": 42.3,
+      "image": "images/IMG-20230101-WA0030.jpg",
+
+      "battingForm": [
+        { "score": "45(30)", "opp": "Lions", "format": "T20", "date": "19 Jul 26" },
+        { "score": "102(71)", "opp": "Kings", "format": "ODI", "date": "15 Jul 26" },
+        { "score": "67(49)", "opp": "Titans", "format": "T20", "date": "09 Jul 26" }
+      ],
+
+      "bowlingForm": [],
+
+      "ranking": [
+        { "format": "T20", "current": 8, "best": 5 },
+        { "format": "ODI", "current": 15, "best": 10 },
+        { "format": "Test", "current": 40, "best": 31 }
+      ],
+
+      "battingSummary": {
+        "matches": 98,
+        "innings": 96,
+        "runs": 2410,
+        "balls": 1762,
+        "highest": "102",
+        "average": 42.3,
+        "strikeRate": 136.8
+      },
+
+      "bowlingSummary": {
+        "matches": 98,
+        "innings": 0,
+        "balls": 0,
+        "runs": 0,
+        "maidens": 0,
+        "wickets": 0,
+        "average": 0,
+        "economy": 0
+      }
+    },
+    {
+      "id": 14,
+      "name": "Yuga J",
+      "team": "NRV LEGENDS",
+      "role": "Bowler",
+      "born": "18 Aug 1999",
+      "birthPlace": "Kadapa",
+      "batting": "Right Hand Bat",
+      "bowling": "Right Arm Medium",
+      "matches": 98,
+      "runs": 2410,
+      "wickets": 0,
+      "strikeRate": 136.80,
+      "economy": "-",
+      "highest": "102",
+      "average": 42.3,
+      "image": "images/IMG-20230101-WA0030.jpg",
+
+      "battingForm": [
+        { "score": "45(30)", "opp": "Lions", "format": "T20", "date": "19 Jul 26" },
+        { "score": "102(71)", "opp": "Kings", "format": "ODI", "date": "15 Jul 26" },
+        { "score": "67(49)", "opp": "Titans", "format": "T20", "date": "09 Jul 26" }
+      ],
+
+      "bowlingForm": [],
+
+      "ranking": [
+        { "format": "T20", "current": 8, "best": 5 },
+        { "format": "ODI", "current": 15, "best": 10 },
+        { "format": "Test", "current": 40, "best": 31 }
+      ],
+
+      "battingSummary": {
+        "matches": 98,
+        "innings": 96,
+        "runs": 2410,
+        "balls": 1762,
+        "highest": "102",
+        "average": 42.3,
+        "strikeRate": 136.8
+      },
+
+      "bowlingSummary": {
+        "matches": 98,
+        "innings": 0,
+        "balls": 0,
+        "runs": 0,
+        "maidens": 0,
+        "wickets": 0,
+        "average": 0,
+        "economy": 0
+      }
+    },
+    {
+      "id": 15,
+      "name": "Sai Raj",
+      "team": "NRV LEGENDS",
+      "role": "Bowler",
+      "born": "18 Aug 1999",
+      "birthPlace": "Kadapa",
+      "batting": "Right Hand Bat",
+      "bowling": "Right Arm Medium",
+      "matches": 98,
+      "runs": 2410,
+      "wickets": 0,
+      "strikeRate": 136.80,
+      "economy": "-",
+      "highest": "102",
+      "average": 42.3,
+      "image": "images/sai raj.jpeg",
+
+      "battingForm": [
+        { "score": "45(30)", "opp": "Lions", "format": "T20", "date": "19 Jul 26" },
+        { "score": "102(71)", "opp": "Kings", "format": "ODI", "date": "15 Jul 26" },
+        { "score": "67(49)", "opp": "Titans", "format": "T20", "date": "09 Jul 26" }
+      ],
+
+      "bowlingForm": [],
+
+      "ranking": [
+        { "format": "T20", "current": 8, "best": 5 },
+        { "format": "ODI", "current": 15, "best": 10 },
+        { "format": "Test", "current": 40, "best": 31 }
+      ],
+
+      "battingSummary": {
+        "matches": 98,
+        "innings": 96,
+        "runs": 2410,
+        "balls": 1762,
+        "highest": "102",
+        "average": 42.3,
+        "strikeRate": 136.8
+      },
+
+      "bowlingSummary": {
+        "matches": 98,
+        "innings": 0,
+        "balls": 0,
+        "runs": 0,
+        "maidens": 0,
+        "wickets": 0,
+        "average": 0,
+        "economy": 0
+      }
+    },
+    {
+      "id": 16,
+      "name": "Sai J",
+      "team": "NRV LEGENDS",
+      "role": "Bowler",
+      "born": "18 Aug 1999",
+      "birthPlace": "Kadapa",
+      "batting": "Right Hand Bat",
+      "bowling": "Right Arm Fast",
+      "matches": 98,
+      "runs": 2410,
+      "wickets": 0,
+      "strikeRate": 136.80,
+      "economy": "-",
+      "highest": "102",
+      "average": 42.3,
+      "image": "images/IMG-20230101-WA0030.jpg",
+
+      "battingForm": [
+        { "score": "45(30)", "opp": "Lions", "format": "T20", "date": "19 Jul 26" },
+        { "score": "102(71)", "opp": "Kings", "format": "ODI", "date": "15 Jul 26" },
+        { "score": "67(49)", "opp": "Titans", "format": "T20", "date": "09 Jul 26" }
+      ],
+
+      "bowlingForm": [
+        { "figures": "3/24", "opp": "Titans", "format": "T20", "date": "20 Jul 26" },
+        { "figures": "2/38", "opp": "Warriors", "format": "ODI", "date": "16 Jul 26" }
+      ],
+
+      "ranking": [
+        { "format": "T20", "current": 8, "best": 5 },
+        { "format": "ODI", "current": 15, "best": 10 },
+        { "format": "Test", "current": 40, "best": 31 }
+      ],
+
+      "battingSummary": {
+        "matches": 98,
+        "innings": 96,
+        "runs": 2410,
+        "balls": 1762,
+        "highest": "102",
+        "average": 42.3,
+        "strikeRate": 136.8
+      },
+
+      "bowlingSummary": {
+        "matches": 98,
+        "innings": 0,
+        "balls": 0,
+        "runs": 0,
+        "maidens": 0,
+        "wickets": 0,
+        "average": 0,
+        "economy": 0
+      }
+    },
+    {
+      "id": 17,
+      "name": "Yuga M",
+      "team": "NRV LEGENDS",
+      "role": "All Rounder",
+      "born": "12 May 1998",
+      "birthPlace": "Hyderabad",
+      "batting": "Right Hand Bat",
+      "bowling": "Right Arm Medium",
+      "matches": 120,
+      "runs": 2850,
+      "wickets": 98,
+      "strikeRate": 142.35,
+      "economy": 6.8,
+      "highest": "118*",
+      "average": 37.8,
+      "image": "images/IMG-20230101-WA0030.jpg",
+
+      "battingForm": [
+        { "score": "78(52)", "opp": "Titans", "format": "T20", "date": "20 Jul 26" },
+        { "score": "65(40)", "opp": "Warriors", "format": "T20", "date": "16 Jul 26" },
+        { "score": "102(74)", "opp": "Kings", "format": "ODI", "date": "10 Jul 26" }
+      ],
+
+      "bowlingForm": [
+        { "figures": "3/24", "opp": "Titans", "format": "T20", "date": "20 Jul 26" },
+        { "figures": "2/38", "opp": "Warriors", "format": "ODI", "date": "16 Jul 26" }
+      ],
+
+      "ranking": [
+        { "format": "T20", "current": 5, "best": 2 },
+        { "format": "ODI", "current": 12, "best": 8 },
+        { "format": "Test", "current": 20, "best": 15 }
+      ],
+
+      "battingSummary": {
+        "matches": 120,
+        "innings": 115,
+        "runs": 2850,
+        "balls": 2015,
+        "highest": "118*",
+        "average": 37.8,
+        "strikeRate": 142.35
+      },
+
+      "bowlingSummary": {
+        "matches": 120,
+        "innings": 88,
+        "balls": 1968,
+        "runs": 2230,
+        "maidens": 6,
+        "wickets": 98,
+        "average": 22.75,
+        "economy": 6.8
+      }
+    },
+    {
+      "id": 18,
+      "name": "J Harish",
+      "team": "NRV LEGENDS",
+      "role": "Bowler",
+      "born": "12 May 1998",
+      "birthPlace": "Hyderabad",
+      "batting": "Right Hand Bat",
+      "bowling": "Right Arm Medium",
+      "matches": 120,
+      "runs": 2850,
+      "wickets": 98,
+      "strikeRate": 142.35,
+      "economy": 6.8,
+      "highest": "118*",
+      "average": 37.8,
+      "image": "images/IMG-20230101-WA0030.jpg",
+
+
+      "battingForm": [
+        { "score": "78(52)", "opp": "Titans", "format": "T20", "date": "20 Jul 26" },
+        { "score": "65(40)", "opp": "Warriors", "format": "T20", "date": "16 Jul 26" },
+        { "score": "102(74)", "opp": "Kings", "format": "ODI", "date": "10 Jul 26" }
+      ],
+
+      "bowlingForm": [
+        { "figures": "2/40", "opp": "Titans", "format": "T20", "date": "20 Jul 26" },
+        { "figures": "1/37", "opp": "Warriors", "format": "ODI", "date": "16 Jul 26" }
+      ],
+
+      "ranking": [
+        { "format": "T20", "current": 5, "best": 2 },
+        { "format": "ODI", "current": 12, "best": 8 },
+        { "format": "Test", "current": 20, "best": 15 }
+      ],
+
+      "battingSummary": {
+        "matches": 120,
+        "innings": 115,
+        "runs": 2850,
+        "balls": 2015,
+        "highest": "118*",
+        "average": 37.8,
+        "strikeRate": 142.35
+      },
+
+      "bowlingSummary": {
+        "matches": 120,
+        "innings": 88,
+        "balls": 1968,
+        "runs": 2230,
+        "maidens": 6,
+        "wickets": 98,
+        "average": 22.75,
+        "economy": 6.8
+      }
+    },
+    {
+      "id": 19,
+      "name": "Prem",
+      "team": "NRV LEGENDS",
+      "role": "Bowler",
+      "born": "12 May 1998",
+      "birthPlace": "Hyderabad",
+      "batting": "Right Hand Bat",
+      "bowling": "Right Arm Medium",
+      "matches": 120,
+      "runs": 2850,
+      "wickets": 98,
+      "strikeRate": 142.35,
+      "economy": 6.8,
+      "highest": "118*",
+      "average": 37.8,
+      "image": "images/IMG-20230101-WA0030.jpg",
+
+
+      "battingForm": [
+        { "score": "78(52)", "opp": "Titans", "format": "T20", "date": "20 Jul 26" },
+        { "score": "65(40)", "opp": "Warriors", "format": "T20", "date": "16 Jul 26" },
+        { "score": "102(74)", "opp": "Kings", "format": "ODI", "date": "10 Jul 26" }
+      ],
+
+      "bowlingForm": [
+        { "figures": "3/24", "opp": "Titans", "format": "T20", "date": "20 Jul 26" },
+        { "figures": "2/38", "opp": "Warriors", "format": "ODI", "date": "16 Jul 26" }
+      ],
+
+      "ranking": [
+        { "format": "T20", "current": 5, "best": 2 },
+        { "format": "ODI", "current": 12, "best": 8 },
+        { "format": "Test", "current": 20, "best": 15 }
+      ],
+
+      "battingSummary": {
+        "matches": 120,
+        "innings": 115,
+        "runs": 2850,
+        "balls": 2015,
+        "highest": "118*",
+        "average": 37.8,
+        "strikeRate": 142.35
+      },
+
+      "bowlingSummary": {
+        "matches": 120,
+        "innings": 88,
+        "balls": 1968,
+        "runs": 2230,
+        "maidens": 6,
+        "wickets": 98,
+        "average": 22.75,
+        "economy": 6.8
+      }
+    }
+  ]
+}

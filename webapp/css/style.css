@@ -1,0 +1,17 @@
+/* Enter your custom styles here */
+.playerName {
+    font-weight: bold;   /* make name bold */
+    font-size: 1rem;     /* slightly bigger */
+}
+
+.teamName {
+    opacity: 0.6;        /* faded look */
+    font-size: 0.9rem;   /* a bit smaller */
+}
+.playerImage {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;       /* makes image circular */
+    object-fit: cover;        /* crop & fit image inside circle */
+    overflow: hidden;         /* ensures no overflow */
+}

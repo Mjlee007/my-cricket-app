@@ -1,0 +1,395 @@
+<mvc:View controllerName="myproject.controller.Myproject"
+    xmlns:mvc="sap.ui.core.mvc" displayBlock="true"
+    xmlns="sap.m"
+    xmlns:l="sap.ui.layout"
+    xmlns:core="sap.ui.core"
+    xmlns:t="sap.ui.table">
+    <App id="myApp">
+
+        <!-- Main Page -->
+        <Page id="mainPage" title="Dashboard">
+            <VBox
+                justifyContent="Center"
+                alignItems="Center"
+                width="100%">
+                <HBox justifyContent="Center" alignItems="Center" wrap="Wrap" width="100%">
+                    <!-- First Tile -->
+                    <VBox class="sapUiTinyMargin">
+                        <GenericTile
+                            header="Players"
+                            subheader="NAGIREDDY VOORU"
+                            press="onTile1Press"
+                            class="sapUiTinyMargin">
+                            <TileContent>
+                                <NumericContent value="Cards" />
+                            </TileContent>
+                        </GenericTile>
+                    </VBox>
+                </HBox>
+            </VBox>
+        </Page>
+        <Page id="playersPage" title="Players" showNavButton="true" navButtonPress="onNavBack">
+             <SplitContainer id="idSplit">
+                <masterPages>
+                    <Page title="Menu">
+                        <List id="menuList" mode="SingleSelectMaster" select="onMenuSelect">
+                            <StandardListItem title="Browse Players" type="Active" />
+                            <StandardListItem title="Records" type="Active" />
+                            <StandardListItem title="Browse Team" type="Active" />
+                        </List>
+                    </Page>
+                </masterPages>
+
+                <detailPages>
+                    <Page id="emptyPage" title="Details">
+                        <Text text="Select an option from the menu." />
+                    </Page>
+                    <Page id="browsePlayersPage" title="Browse Players">
+                        <VBox class="sapUiSmallMargin">
+                            <SearchField
+                                width="100%"
+                                placeholder="Search players..."
+                                liveChange="onSearchPlayers" />
+
+                        <List id="playersList" items="{/players}">
+                        <CustomListItem type="Navigation" press="onPlayerPress">
+                                <HBox fitContainer="true" alignItems="Center" class="sapUiSmallMargin">
+                                    <Image src="{image}"  class="playerImage sapUiTinyMarginEnd"  press="onImagePress"/>
+                                    <VBox>
+                                        <Text text="{name}" design="Bold" class="playerName" showNavButton="true" />
+                                        <Text text="{team}" class="teamName"/>
+                                    </VBox>
+                                </HBox>
+                        </CustomListItem>
+                        </List>
+                        </VBox>
+                    </Page>
+                    <Page id="recordsPage" title="Records">
+                        <Text text="Records page content goes here." />
+                    </Page>
+                    <Page id="browseTeamPage" title="Browse Team">
+                        <Text text="Browse Team page content goes here." />
+                    </Page>
+                   <Page
+    id="playerDetailsPage"
+    title="Player Profile"
+    showNavButton="true"
+    navButtonPress="onBackToPlayers">
+
+    <ScrollContainer
+        height="100%"
+        vertical="true">
+
+        <VBox class="sapUiMediumMargin">
+
+            <!-- ================= Top Section ================= -->
+
+            <HBox renderType="Bare" width="100%">
+
+                <!-- Left Card -->
+
+                <Panel width="30%" class="sapUiSmallMarginEnd">
+
+                    <VBox class="sapUiMediumMargin">
+
+                        <HBox alignItems="Center">
+
+                            <Avatar
+                                src="{image}"
+                                displaySize="XL"
+                                displayShape="Square"/>
+
+                            <VBox class="sapUiMediumMarginBegin">
+
+                                <Title text="{name}"/>
+
+                                <ObjectStatus
+                                    text="{team}"
+                                    state="Success"/>
+
+                            </VBox>
+
+                        </HBox>
+
+                        <Toolbar/>
+
+                       <VBox class="sapUiTinyMarginBottom">
+                            <Text text="Born" />
+                            <Text text="{born}" design="Bold" />
+                        </VBox>
+
+                        <VBox class="sapUiTinyMarginBottom">
+                            <Text text="Birth Place" />
+                            <Text text="{birthPlace}" design="Bold" />
+                        </VBox>
+
+                        <VBox class="sapUiTinyMarginBottom">
+                            <Text text="Role" />
+                            <Text text="{role}" design="Bold" />
+                        </VBox>
+
+                        <VBox class="sapUiTinyMarginBottom">
+                            <Text text="Batting Style" />
+                            <Text text="{batting}" design="Bold" />
+                        </VBox>
+
+                        <VBox class="sapUiTinyMarginBottom">
+                            <Text text="Bowling Style" />
+                            <Text text="{bowling}" design="Bold" />
+                        </VBox>
+
+                    </VBox>
+
+                </Panel>
+
+
+                <!-- Batting Form -->
+
+                <Panel
+                    width="35%"
+                    headerText="Batting Form"
+                    class="sapUiSmallMarginEnd">
+
+                    <Table
+                        items="{battingForm}">
+
+                        <columns>
+
+                            <Column>
+                                <Text text="Score"/>
+                            </Column>
+
+                            <Column>
+                                <Text text="Opp"/>
+                            </Column>
+
+                            <Column>
+                                <Text text="Format"/>
+                            </Column>
+
+                            <Column>
+                                <Text text="Date"/>
+                            </Column>
+
+                        </columns>
+
+                        <items>
+
+                            <ColumnListItem>
+
+                                <cells>
+
+                                    <Text text="{score}"/>
+
+                                    <Text text="{opp}"/>
+
+                                    <Text text="{format}"/>
+
+                                    <Text text="{date}"/>
+
+                                </cells>
+
+                            </ColumnListItem>
+
+                        </items>
+
+                    </Table>
+
+                </Panel>
+
+
+                <!-- Bowling Form -->
+
+                <Panel
+                    width="35%"
+                    headerText="Bowling Form">
+
+                    <Table
+                        items="{bowlingForm}">
+
+                        <columns>
+
+                            <Column>
+
+                                <Text text="Figures"/>
+
+                            </Column>
+
+                            <Column>
+
+                                <Text text="Opp"/>
+
+                            </Column>
+
+                            <Column>
+
+                                <Text text="Format"/>
+
+                            </Column>
+
+                            <Column>
+
+                                <Text text="Date"/>
+
+                            </Column>
+
+                        </columns>
+
+                        <items>
+
+                            <ColumnListItem>
+
+                                <cells>
+
+                                    <Text text="{figures}"/>
+
+                                    <Text text="{opp}"/>
+
+                                    <Text text="{format}"/>
+
+                                    <Text text="{date}"/>
+
+                                </cells>
+
+                            </ColumnListItem>
+
+                        </items>
+
+                    </Table>
+
+                </Panel>
+
+            </HBox>
+
+            <!-- ================= Bottom Section ================= -->
+
+            <HBox width="100%" class="sapUiMediumMarginTop">
+
+                <!-- ICC Ranking -->
+
+                <Panel
+                    width="50%"
+                    headerText="ICC Rankings"
+                    class="sapUiSmallMarginEnd">
+
+                    <Table items="{ranking}">
+
+                        <columns>
+
+                            <Column width="8rem">
+                                <Text text="Format"/>
+                            </Column>
+
+                            <Column width="8rem">
+                                <Text text="Rank"/>
+                            </Column>
+
+                            <Column width="8rem">
+                                <Text text="Best"/>
+                            </Column>
+
+                        </columns>
+
+                        <items>
+
+                            <ColumnListItem>
+
+                                <cells>
+
+                                    <Text text="{format}"/>
+
+                                    <Text text="{current}"/>
+
+                                    <Text text="{best}"/>
+
+                                </cells>
+
+                            </ColumnListItem>
+
+                        </items>
+
+                    </Table>
+
+                </Panel>
+
+
+                <!-- Batting Summary -->
+
+                <Panel
+                    width="100%"
+                    headerText="Batting Career Summary"
+                    class="sapUiSmallMarginEnd">
+
+                    <VBox class="sapUiSmallMargin">
+
+                        <ObjectAttribute
+                            title="Matches"
+                            text="{matches}"/>
+
+                        <ObjectAttribute
+                            title="Runs"
+                            text="{runs}"/>
+
+                        <ObjectAttribute
+                            title="Highest"
+                            text="{highest}"/>
+
+                        <ObjectAttribute
+                            title="Average"
+                            text="{average}"/>
+
+                        <ObjectAttribute
+                            title="Strike Rate"
+                            text="{strikeRate}"/>
+
+                    </VBox>
+
+                </Panel>
+
+
+                <!-- Bowling Summary -->
+
+                <Panel
+                    width="100%"
+                    class="sapUiTinyMarginBegin"
+                    headerText="Bowling Career Summary">
+
+                    <VBox class="sapUiSmallMargin">
+
+                        <ObjectAttribute
+                            title="Matches"
+                            text="{matches}"/>
+
+                        <ObjectAttribute
+                            title="Wickets"
+                            text="{wickets}"/>
+
+                        <ObjectAttribute
+                            title="Best"
+                            text="{bestBowling}"/>
+
+                        <ObjectAttribute
+                            title="Average"
+                            text="{bowlingAverage}"/>
+
+                        <ObjectAttribute
+                            title="Economy"
+                            text="{economy}"/>
+
+                    </VBox>
+
+                </Panel>
+
+            </HBox>
+
+        </VBox>
+
+    </ScrollContainer>
+
+</Page>
+                </detailPages>
+            </SplitContainer>
+        </Page>
+
+    </App>
+</mvc:View>
